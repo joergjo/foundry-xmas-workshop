@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "dataset": "Santa Delivery Operations",
+    "version": "1.2",
+    "fictional": true
+  },
+  "reindeer": [
+    {
+      "id": "R01",
+      "name": "Rudolph",
+      "max_capacity_gu": 200,
+      "max_range_km": 5000,
+      "specialty": "low_visibility_navigation",
+      "verified_equipment": []
+    },
+    {
+      "id": "R02",
+      "name": "Dasher",
+      "max_capacity_gu": 150,
+      "max_range_km": 4000,
+      "specialty": "high_speed",
+      "verified_equipment": []
+    },
+    {
+      "id": "R03",
+      "name": "Dancer",
+      "max_capacity_gu": 180,
+      "max_range_km": 3500,
+      "specialty": "fragile_transport",
+      "verified_equipment": []
+    },
+    {
+      "id": "R04",
+      "name": "Prancer",
+      "max_capacity_gu": 120,
+      "max_range_km": 3000,
+      "specialty": "precision_landing",
+      "verified_equipment": []
+    },
+    {
+      "id": "R05",
+      "name": "Vixen",
+      "max_capacity_gu": 160,
+      "max_range_km": 4500,
+      "specialty": "extreme_cold_and_temperature_control",
+      "verified_equipment": []
+    },
+    {
+      "id": "R06",
+      "name": "Comet",
+      "max_capacity_gu": 220,
+      "max_range_km": 5500,
+      "specialty": "heavy_transport",
+      "verified_equipment": []
+    },
+    {
+      "id": "R07",
+      "name": "Cupid",
+      "max_capacity_gu": 140,
+      "max_range_km": 3500,
+      "specialty": "urban_delivery",
+      "verified_equipment": []
+    },
+    {
+      "id": "R08",
+      "name": "Blitzen",
+      "max_capacity_gu": 190,
+      "max_range_km": 4500,
+      "specialty": "strong_wind",
+      "verified_equipment": []
+    }
+  ]
+}

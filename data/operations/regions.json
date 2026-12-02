@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "dataset": "Santa Delivery Operations",
+    "version": "1.2",
+    "fictional": true
+  },
+  "regions": [
+    {
+      "id": "REG-DE",
+      "name": "Germany",
+      "distance_km": 3000,
+      "baseline_weather_severity": "normal"
+    },
+    {
+      "id": "REG-FR",
+      "name": "France",
+      "distance_km": 3500,
+      "baseline_weather_severity": "normal"
+    },
+    {
+      "id": "REG-IS",
+      "name": "Iceland",
+      "distance_km": 2500,
+      "baseline_weather_severity": "severe"
+    },
+    {
+      "id": "REG-UK",
+      "name": "United Kingdom",
+      "distance_km": 3800,
+      "baseline_weather_severity": "moderate"
+    },
+    {
+      "id": "REG-NO",
+      "name": "Norway",
+      "distance_km": 2000,
+      "baseline_weather_severity": "severe"
+    }
+  ]
+}

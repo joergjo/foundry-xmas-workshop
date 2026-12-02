@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "dataset": "Santa Delivery Operations",
+    "version": "1.2",
+    "fictional": true
+  },
+  "snapshot_id": "WORKSHOP-BASELINE",
+  "observed_at_utc": "2026-12-24T17:00:00Z",
+  "reindeer_availability": [
+    {
+      "reindeer_id": "R01",
+      "available": true,
+      "remaining_capacity_gu": 200
+    },
+    {
+      "reindeer_id": "R02",
+      "available": true,
+      "remaining_capacity_gu": 150
+    },
+    {
+      "reindeer_id": "R03",
+      "available": false,
+      "remaining_capacity_gu": 0
+    },
+    {
+      "reindeer_id": "R04",
+      "available": true,
+      "remaining_capacity_gu": 120
+    },
+    {
+      "reindeer_id": "R05",
+      "available": true,
+      "remaining_capacity_gu": 160
+    },
+    {
+      "reindeer_id": "R06",
+      "available": true,
+      "remaining_capacity_gu": 220
+    },
+    {
+      "reindeer_id": "R07",
+      "available": false,
+      "remaining_capacity_gu": 0
+    },
+    {
+      "reindeer_id": "R08",
+      "available": true,
+      "remaining_capacity_gu": 190
+    }
+  ]
+}

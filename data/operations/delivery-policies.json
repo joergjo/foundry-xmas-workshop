@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "dataset": "Santa Delivery Operations",
+    "version": "1.2",
+    "fictional": true
+  },
+  "policies": [
+    {
+      "id": "POL-001",
+      "name": "Capacity",
+      "rule": "Assigned gift units must not exceed remaining capacity of assigned reindeer."
+    },
+    {
+      "id": "POL-002",
+      "name": "Availability",
+      "rule": "Only currently available reindeer may be assigned."
+    },
+    {
+      "id": "POL-003",
+      "name": "Range",
+      "rule": "Each assigned reindeer must have max_range_km >= region distance_km."
+    },
+    {
+      "id": "POL-004",
+      "name": "Special Handling",
+      "rule": "Heavy gifts require Comet. Fragile gifts require Dancer or verified special handling equipment. Temperature-sensitive gifts require Vixen or verified temperature-control equipment. Verified equipment is listed per reindeer in reindeer.json (verified_equipment)."
+    },
+    {
+      "id": "POL-005",
+      "name": "Weather",
+      "rule": "Current weather and region-specific requirements must be checked before confirming feasibility."
+    },
+    {
+      "id": "POL-006",
+      "name": "Uncertainty",
+      "rule": "Do not guarantee feasibility if required information is missing."
+    }
+  ],
+  "regional_rules": [
+    {
+      "region_id": "REG-DE",
+      "rule": "Environmentally friendly transportation is recommended, not mandatory."
+    },
+    {
+      "region_id": "REG-FR",
+      "rule": "Urban night landings from 22:00 to 06:00 local time are prohibited; ask for landing location and time when relevant."
+    },
+    {
+      "region_id": "REG-IS",
+      "rule": "During severe snowstorms Rudolph is required; fragile gifts require Dancer or verified special handling equipment; no unconditional guarantee during extreme weather."
+    },
+    {
+      "region_id": "REG-UK",
+      "rule": "Fragile gifts require Dancer or verified special handling equipment."
+    },
+    {
+      "region_id": "REG-NO",
+      "rule": "Below -20 C Vixen is required; standard transport without cold protection is prohibited."
+    }
+  ],
+  "planning_assumptions": [
+    "Each request has one region and one gift type.",
+    "A request may be split across eligible reindeer.",
+    "Each reindeer can be assigned to only one request per planning window.",
+    "Region distance is the total mission distance.",
+    "No routing or travel-time simulation.",
+    "Hard constraints override preferences."
+  ]
+}

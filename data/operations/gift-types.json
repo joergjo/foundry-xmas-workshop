@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "dataset": "Santa Delivery Operations",
+    "version": "1.2",
+    "fictional": true
+  },
+  "gift_types": [
+    {
+      "id": "GIFT-STD",
+      "name": "Standard",
+      "gift_units_per_item": 1,
+      "handling_requirement": null
+    },
+    {
+      "id": "GIFT-FRG",
+      "name": "Fragile",
+      "gift_units_per_item": 1,
+      "handling_requirement": {
+        "category": "fragile",
+        "required_reindeer_ids": [
+          "R03"
+        ],
+        "alternative_verified_equipment": "special_handling"
+      }
+    },
+    {
+      "id": "GIFT-HVY",
+      "name": "Heavy",
+      "gift_units_per_item": 3,
+      "handling_requirement": {
+        "category": "heavy",
+        "required_reindeer_ids": [
+          "R06"
+        ],
+        "alternative_verified_equipment": null
+      }
+    },
+    {
+      "id": "GIFT-TMP",
+      "name": "Temperature Sensitive",
+      "gift_units_per_item": 2,
+      "handling_requirement": {
+        "category": "temperature_sensitive",
+        "required_reindeer_ids": [
+          "R05"
+        ],
+        "alternative_verified_equipment": "temperature_control"
+      }
+    }
+  ]
+}

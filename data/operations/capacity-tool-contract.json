@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "dataset": "Santa Delivery Operations",
+    "version": "1.2",
+    "fictional": true
+  },
+  "tool": "get_delivery_capacity",
+  "description": "Pure aggregate capacity calculation, not a feasibility check.",
+  "inputs": {
+    "region_id": "known region ID; validated only, not used in the calculation",
+    "gift_type_id": "known gift type ID; determines gift_units_per_item",
+    "gift_count": "nonnegative integer"
+  },
+  "formula": "required_capacity_gu = gift_count * gift_units_per_item; available_capacity_gu = sum(remaining_capacity_gu for reindeer with available = true); capacity_sufficient = required_capacity_gu <= available_capacity_gu",
+  "exclusions": [
+    "range",
+    "gift-type suitability",
+    "regional policies",
+    "weather",
+    "assignment conflicts across multiple requests"
+  ],
+  "baseline_available_capacity_gu": 1040,
+  "output": {
+    "region_id": "string (echo of input)",
+    "gift_type_id": "string (echo of input)",
+    "gift_count": "integer (echo of input)",
+    "gift_units_per_item": "integer",
+    "required_capacity_gu": "integer",
+    "available_capacity_gu": "integer",
+    "capacity_sufficient": "boolean"
+  },
+  "errors": [
+    {
+      "code": "UNKNOWN_REGION",
+      "when": "region_id not found in regions.json"
+    },
+    {
+      "code": "UNKNOWN_GIFT_TYPE",
+      "when": "gift_type_id not found in gift-types.json"
+    },
+    {
+      "code": "INVALID_GIFT_COUNT",
+      "when": "gift_count is not a nonnegative integer"
+    }
+  ],
+  "stateless_note": "Each call evaluates the baseline snapshot independently; capacity is not reserved or reduced across calls.",
+  "example": {
+    "region_id": "REG-DE",
+    "gift_type_id": "GIFT-STD",
+    "gift_count": 100,
+    "gift_units_per_item": 1,
+    "required_capacity_gu": 100,
+    "available_capacity_gu": 1040,
+    "capacity_sufficient": true
+  }
+}

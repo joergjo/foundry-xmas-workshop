@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "dataset": "Santa Delivery Operations",
+    "version": "1.2",
+    "fictional": true
+  },
+  "snapshot_id": "WORKSHOP-BASELINE",
+  "observed_at_utc": "2026-12-24T17:00:00Z",
+  "weather_conditions": [
+    {
+      "region_id": "REG-DE",
+      "condition": "Clear",
+      "temperature_c": -2,
+      "wind_speed_kmh": 10,
+      "severity": "normal",
+      "timezone": "Europe/Berlin",
+      "observed_at_local": "2026-12-24T18:00:00+01:00"
+    },
+    {
+      "region_id": "REG-FR",
+      "condition": "Cloudy",
+      "temperature_c": 4,
+      "wind_speed_kmh": 20,
+      "severity": "normal",
+      "timezone": "Europe/Paris",
+      "observed_at_local": "2026-12-24T18:00:00+01:00"
+    },
+    {
+      "region_id": "REG-IS",
+      "condition": "Snowstorm",
+      "temperature_c": -15,
+      "wind_speed_kmh": 75,
+      "severity": "severe",
+      "timezone": "Atlantic/Reykjavik",
+      "observed_at_local": "2026-12-24T17:00:00+00:00"
+    },
+    {
+      "region_id": "REG-UK",
+      "condition": "Rain",
+      "temperature_c": 5,
+      "wind_speed_kmh": 35,
+      "severity": "moderate",
+      "timezone": "Europe/London",
+      "observed_at_local": "2026-12-24T17:00:00+00:00"
+    },
+    {
+      "region_id": "REG-NO",
+      "condition": "Extreme Cold",
+      "temperature_c": -28,
+      "wind_speed_kmh": 15,
+      "severity": "severe",
+      "timezone": "Europe/Oslo",
+      "observed_at_local": "2026-12-24T18:00:00+01:00"
+    }
+  ]
+}

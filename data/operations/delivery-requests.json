@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "dataset": "Santa Delivery Operations",
+    "version": "1.2",
+    "fictional": true
+  },
+  "delivery_requests": [
+    {
+      "id": "DEL-001",
+      "region_id": "REG-DE",
+      "gift_type_id": "GIFT-STD",
+      "gift_count": 100,
+      "required_capacity_gu": 100,
+      "priority": "Normal"
+    },
+    {
+      "id": "DEL-002",
+      "region_id": "REG-IS",
+      "gift_type_id": "GIFT-FRG",
+      "gift_count": 80,
+      "required_capacity_gu": 80,
+      "priority": "High"
+    },
+    {
+      "id": "DEL-003",
+      "region_id": "REG-FR",
+      "gift_type_id": "GIFT-STD",
+      "gift_count": 150,
+      "required_capacity_gu": 150,
+      "priority": "Normal"
+    },
+    {
+      "id": "DEL-004",
+      "region_id": "REG-UK",
+      "gift_type_id": "GIFT-HVY",
+      "gift_count": 50,
+      "required_capacity_gu": 150,
+      "priority": "High"
+    },
+    {
+      "id": "DEL-005",
+      "region_id": "REG-NO",
+      "gift_type_id": "GIFT-TMP",
+      "gift_count": 60,
+      "required_capacity_gu": 120,
+      "priority": "High"
+    }
+  ]
+}
