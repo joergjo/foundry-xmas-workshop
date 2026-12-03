@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+*.envrc
+mcp
+santa-mcp
+*_test.go
+README.md
+AGENTS.md
+Makefile

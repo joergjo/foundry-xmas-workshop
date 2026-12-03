@@ -1,0 +1,14 @@
+services:
+  santa-mcp:
+    image: ${IMAGE:-joergjo/santa-mcp}:${TAG:-dev}
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      SANTA_API_KEY_1: ${SANTA_API_KEY_1:?Set SANTA_API_KEY_1 in .env or your environment}
+      SANTA_API_KEY_2: ${SANTA_API_KEY_2:?Set SANTA_API_KEY_2 in .env or your environment}
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
