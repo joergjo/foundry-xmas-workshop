@@ -8,3 +8,4 @@ santa-mcp
 README.md
 AGENTS.md
 Makefile
+deploy.sh

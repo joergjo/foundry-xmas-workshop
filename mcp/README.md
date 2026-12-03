@@ -177,8 +177,40 @@ docker run --rm -p 127.0.0.1:8080:8080 santa-mcp -insecure
 ```
 
 The default image entrypoint also accepts `-insecure=false`. Stop containers
-normally for graceful shutdown. Cloud provisioning and TLS termination are
-intentionally outside this local deployment setup.
+normally for graceful shutdown.
+
+## Deploy to Azure Container Apps Express
+
+[`deploy.sh`](deploy.sh) creates a resource group, an Express environment, and
+an app with HTTPS ingress forwarding to port 8080. It keeps API-key authentication
+enabled, stores both keys as Container Apps secrets, and scales from zero to one
+replica. Running the script creates billable Azure resources.
+
+Install Azure CLI and the `containerapp` extension (version **1.3.0b4** or later),
+then sign in with `az login`. Use a region that
+[supports Express](https://learn.microsoft.com/azure/container-apps/express-overview#region-availability).
+The script uses the currently selected Azure CLI subscription. Select it with
+`az account set --subscription "<subscription-id>"` before running the script.
+
+From this directory, publish the `linux/amd64` image and deploy:
+
+```sh
+make release
+az account set --subscription "<subscription-id>"
+export RESOURCE_GROUP="santa-mcp-rg"
+export LOCATION="swedencentral"
+# Export SANTA_API_KEY_1 and SANTA_API_KEY_2 securely before running.
+bash deploy.sh
+```
+
+`IMAGE_NAME` defaults to `joergjo/santa-mcp`; `IMAGE_TAG` defaults to the short
+HEAD commit SHA, matching `make release`. Export either variable to override it
+for both commands. The image must already be published and anonymously pullable.
+`APP_NAME` and `ENVIRONMENT_NAME` default to `santa-mcp` and `santa-mcp-env`.
+Secrets must be exported in the shell; the script does not read `.env`.
+
+The script prints the HTTPS `/mcp` and `/healthz` URLs. Configure clients with
+the MCP URL and a `santa-api-key` header containing either key.
 
 ## Develop
 
