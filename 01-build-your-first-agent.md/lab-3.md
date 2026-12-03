@@ -25,15 +25,23 @@ Der Trainer stellt dir fünf fiktive Dokumente zur Verfügung:
 - [ ] Warte, bis alle Dokumente verarbeitet sind.
 - [ ] Speichere die Knowledge Base.
 
-> **Hinweis:** Die Verarbeitung der Dokumente kann einige Minuten dauern. Fahre erst fort, wenn alle Dokumente als verarbeitet angezeigt werden.
+![Connect to Foundry IQ](media/03-connect-foundry-iq.png)
+
+![Create knowledge source](media/03-knowledge-source.png)
+
+![Create knowledge base](media/03-knowledge-base.png)
+
 
 ## Aufgabe 3.2 – Knowledge Base mit dem Agenten verbinden
 
+- [ ] Wenn du noch auf der die Seite mit der gerade angelegten Knowledge Base bist, klicke auf **Use in an agent". Dann kannst du direkt mit [Schritt 3.3](#aufgabe-33--wissensabfragen-testen) weitermachen. Ansonsten...
 - [ ] Öffne deinen Agenten.
 - [ ] Klicke in der Seitenleiste unter **Knowledge** auf **Add** und dann auf **Connect to Foundry IQ**.
 - [ ] Wähle die Knowledge Base `santa-delivery-kb` aus. Lass die vorgeschlagene Connection unverändert.
 - [ ] Speichere die Konfiguration.
 - [ ] Starte eine neue Unterhaltung.
+
+> **Hinweis:** Die Verarbeitung der Dokumente kann einige Minuten dauern. Sollte es im nächsten Schritt zu Fehlern kommen, warte bitte kurz und versuche es erneut.
 
 ## Aufgabe 3.3 – Wissensabfragen testen
 
