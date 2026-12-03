@@ -70,10 +70,10 @@ func newHTTPHandler(data *operationData, auth authConfig, logger *slog.Logger) h
 	})
 	mux := http.NewServeMux()
 	// The MCP SDK rejects unsupported HTTP methods; stateless mode accepts only POST.
-	mux.Handle("/mcp", auth.protect(http.NewCrossOriginProtection().Handler(handler)))
+	mux.Handle("/mcp", auth.protect(http.NewCrossOriginProtection().Handler(handler), logger))
 	mux.HandleFunc("GET /healthz", func(w http.ResponseWriter, _ *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
-		_, _ = io.WriteString(w, "{\"status\":\"ok\"}\n")
+		io.WriteString(w, "{\"status\":\"ok\"}\n")
 	})
 	return mux
 }

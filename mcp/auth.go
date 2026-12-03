@@ -4,6 +4,7 @@ import (
 	"crypto/sha256"
 	"crypto/subtle"
 	"fmt"
+	"log/slog"
 	"net/http"
 	"strings"
 )
@@ -31,11 +32,12 @@ func newAuth(insecure bool, getenv func(string) string) (authConfig, error) {
 }
 
 // protect returns middleware that enforces a single valid santa-api-key header.
-func (a authConfig) protect(next http.Handler) http.Handler {
+func (a authConfig) protect(next http.Handler, logger *slog.Logger) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		if !a.insecure {
 			values := r.Header.Values("santa-api-key")
 			if len(values) != 1 {
+				logger.WarnContext(r.Context(), "unauthorized MCP request", "reason", "missing or duplicate API-key header")
 				http.Error(w, "unauthorized", http.StatusUnauthorized)
 				return
 			}
@@ -43,6 +45,7 @@ func (a authConfig) protect(next http.Handler) http.Handler {
 			first := subtle.ConstantTimeCompare(digest[:], a.keys[0][:])
 			second := subtle.ConstantTimeCompare(digest[:], a.keys[1][:])
 			if first|second != 1 {
+				logger.WarnContext(r.Context(), "unauthorized MCP request", "reason", "invalid API key")
 				http.Error(w, "unauthorized", http.StatusUnauthorized)
 				return
 			}

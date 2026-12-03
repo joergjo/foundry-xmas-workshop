@@ -93,9 +93,10 @@ func TestAuthentication(t *testing.T) {
 		t.Run(tt.name, func(t *testing.T) {
 			auth := auth
 			auth.insecure = tt.insecure
+			var logs bytes.Buffer
 			handler := auth.protect(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
 				w.WriteHeader(http.StatusNoContent)
-			}))
+			}), newLogger(&logs))
 			req := httptest.NewRequest(http.MethodPost, "/mcp", nil)
 			for _, value := range tt.values {
 				req.Header.Add("santa-api-key", value)
@@ -104,6 +105,22 @@ func TestAuthentication(t *testing.T) {
 			handler.ServeHTTP(recorder, req)
 			if got := recorder.Code; got != tt.want {
 				t.Errorf("got status %d, want %d", got, tt.want)
+			}
+			if tt.want == http.StatusUnauthorized {
+				var entry map[string]any
+				if err := json.Unmarshal(logs.Bytes(), &entry); err != nil {
+					t.Fatalf("got log %q, error %v; want one JSON warning", logs.String(), err)
+				}
+				if entry["level"] != "WARN" || entry["msg"] != "unauthorized MCP request" {
+					t.Errorf("got log %v, want unauthorized access warning", entry)
+				}
+			} else if logs.Len() != 0 {
+				t.Errorf("got log %q, want no authentication warning", logs.String())
+			}
+			for _, secret := range []string{"first-test-key", "second-test-key", "not-a-key"} {
+				if strings.Contains(logs.String(), secret) {
+					t.Fatal("got API key in authentication logs, want no secrets")
+				}
 			}
 		})
 	}
