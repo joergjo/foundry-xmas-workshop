@@ -1,4 +1,4 @@
-# Workshop 1 – Build Your First AI Agent
+# Build Your First AI Agent
 
 ## From Prompts to Knowledge and Tools
 
@@ -16,7 +16,7 @@ Du entwickelst einen funktionsfähigen **Santa's Delivery Assistant**. Der Agent
 - aktuelle operative Informationen über vorbereitete MCP-Tools abrufen,
 - Knowledge und Tools in einer anspruchsvolleren Lieferaufgabe kombinieren.
 
-Am Ende hast du einen gespeicherten Agenten, den du in Workshop 2 weiterentwickelst.
+Am Ende hast du einen gespeicherten, funktionsfähigen Agenten.
 
 ## Lernziele
 
@@ -25,28 +25,31 @@ Nach diesem Workshop kannst du:
 1. den Unterschied zwischen einem Sprachmodell und einem Agenten erläutern,
 2. einen Prompt Agent in Microsoft Foundry erstellen,
 3. das Verhalten eines Agenten mit Instructions steuern,
-4. eine vorbereitete Foundry-IQ-Knowledge-Base anbinden,
-5. ein vorbereitetes MCP-Tool integrieren und Tool-Aufrufe prüfen,
+4. eine Foundry-IQ-Knowledge-Base erstellen und mit deinem Agenten verbinden,
+5. ein MCP-Tool integrieren und Tool-Aufrufe prüfen,
 6. deinen Agenten mit definierten Testfällen verbessern.
 
 ## Voraussetzungen
 
 Der Veranstalter stellt bereit:
 
-- ein Microsoft-Foundry-Projekt für dich,
-- ein unterstütztes Modell-Deployment,
-- die vorbereitete Foundry-IQ-Knowledge-Base mit fiktiven Lieferdokumenten,
-- eine vorbereitete MCP-Verbindung,
+- eine eigene Microsoft-Foundry-Ressource mit einem Projekt für dich,
+- die benötigten Modell-Deployments in diesem Projekt,
+- fünf fiktive Lieferdokumente, aus denen du eine Foundry-IQ-Knowledge-Base erstellst,
+- einen vorbereiteten MCP-Server; Endpoint und Zugangsschlüssel erhältst du im Workshop,
 - ausschließlich fiktive Testdaten.
 
 Du benötigst:
 
 - Zugriff auf dein zugewiesenes Foundry-Projekt,
-- Berechtigung zum Erstellen und Bearbeiten von Agents,
+- Berechtigung zum Erstellen und Bearbeiten von Agents, Knowledge Bases und Tool-Verbindungen in deinem Projekt,
 - einen aktuellen Browser.
 
 > [!IMPORTANT]
-> Verwende nur dein zugewiesenes Projekt und keine echten Kunden- oder Personendaten. Erstelle den Agenten mit **Microsoft Copilot Harness**. Diese Auswahl ist für die Fortsetzung in Workshop 2 erforderlich.
+> Verwende nur dein zugewiesenes Projekt und keine echten Kunden- oder Personendaten. Erstelle den Agenten mit **Microsoft Copilot Harness**. Diese Auswahl lässt sich nachträglich nicht ändern.
+
+> [!NOTE]
+> Der Microsoft Copilot harness befindet sich in der Public Preview. Oberfläche und Funktionsumfang können sich daher kurzfristig ändern.
 
 ## Arbeitsweise
 
@@ -64,6 +67,7 @@ Jedes Lab folgt demselben Muster:
 
 | Zeit | Aktivität |
 | --- | --- |
+| vor Beginn | Lab 0: Projektzugriff prüfen (ca. 5 Minuten) |
 | 00:00–00:20 | Einführung: AI Agents und Microsoft Foundry |
 | 00:20–00:45 | Lab 1: Create Your Agent |
 | 00:45–01:15 | Lab 2: Control Your Agent |
@@ -98,4 +102,4 @@ Jedes Lab folgt demselben Muster:
 | Tool wird nicht aufgerufen | Tool zugeordnet? Neue Unterhaltung? Prompt verlangt aktuelle operative Daten? |
 | Tool liefert Fehler | Verbindung und Berechtigungen nicht selbst ändern; Trainer informieren. |
 | Copilot Harness fehlt | Agent nicht mit anderer Runtime erstellen; Trainer informieren. |
-| Du kommst nicht weiter | Dem Agenten auf die letzte funktionierende Version zurücksetzen. |
+| Du kommst nicht weiter | Den Agenten auf die letzte funktionierende Version zurücksetzen. |

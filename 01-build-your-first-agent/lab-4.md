@@ -15,20 +15,19 @@ Der Agent kennt Lieferregeln, benötigt aber aktuelle operative Daten. Du bindes
 TODO!
 
 > [!NOTE]
-> MCP-Server, Authentifizierung und Berechtigungen wurden vorbereitet. Du entwickelst in diesem Workshop keinen MCP-Server.
-
+> Der MCP-Server wurde vom Veranstalter vorbereitet. Endpoint und Zugangsschlüssel erhältst du im Workshop. Du entwickelst in diesem Workshop keinen MCP-Server.
 
 ## Aufgabe 4.1 – MCP-Tool hinzufügen
 
 - [ ] Öffne deinen Agenten.
-- [ ] In der linken Seiteleiste unter Tools, klicke auf **Add** und **Add tools**.
+- [ ] Klicke in der linken Seitenleiste unter **Tools** auf **Add** und dann auf **Add tools**.
 - [ ] Wähle **MCP** beziehungsweise den vom Trainer gezeigten Tool-Typ.
-- [ ] In dem Dialog "Select a tool", wähle den Reiter **Custom**.
-- [ ] Klicke auf "Model Context Protocol" und **Create**.
-- [ ] Fülle den Diaglog "Add Model Context Protocol tool" wie folgt aus:
+- [ ] Wähle im Dialog **Select a tool** den Reiter **Custom**.
+- [ ] Klicke auf **Model Context Protocol** und dann auf **Create**.
+- [ ] Fülle den Dialog **Add Model Context Protocol tool** wie folgt aus:
   - Name: `santa-mcp`
-  - Remote MCP server endpoint: Diese URL teilen wir im Workshop mit
-  - Authetication: `Key-based``
+  - Remote MCP server endpoint: Diese URL teilen wir im Workshop mit.
+  - Authentication: `Key-based`
   - Credential: `santa-mcp-key` als Schlüssel. Den Wert teilen wir im Workshop mit.
 - [ ] Speichere die Konfiguration.
 - [ ] Starte eine neue Unterhaltung.
@@ -45,6 +44,9 @@ TODO!
 Which reindeer are available for deliveries tonight?
 ```
 
+> [!NOTE]
+> Die Tools liefern einen festen Datenstand für Heiligabend (24.12., 17:00 UTC). Behandle diesen Stand im Workshop als „heute Abend“.
+
 Prüfe in der UI, soweit sichtbar:
 
 - [ ] Wurde das richtige Tool aufgerufen?
@@ -56,7 +58,7 @@ Prüfe in der UI, soweit sichtbar:
 ![Approve tool call](media/04-approve-mcp-tool.png)
 
 > [!NOTE]
-> Wenn du wie oben beschrieben ein MCP-Server-Tool zu einem Agenten hinzufügst, muss jeder Tool-Aufruf genehmigt werden. Du kannst dies ändern, in dem du in der Seitenleiste auf den drei Punkte rechts neben dem santa-mcp Tool klickst, **Edit** auswählst. Wähle unter "Approval settings for tools in this MCP server for this agent" die Option "Always auto-approve all tools" und klicke auf **Apply**.
+> Wenn du wie oben beschrieben ein MCP-Server-Tool zu einem Agenten hinzufügst, muss jeder Tool-Aufruf genehmigt werden. Durchlaufe die Genehmigung in dieser Aufgabe mindestens einmal bewusst. Danach kannst du das ändern, indem du in der Seitenleiste auf die drei Punkte rechts neben dem Tool `santa-mcp` klickst und **Edit** auswählst. Wähle unter "Approval settings for tools in this MCP server for this agent" die Option "Always auto-approve all tools" und klicke auf **Apply**.
 > ![Auto approval](media/04-auto-approve.png)
 
 ## Aufgabe 4.3 – Tool-Nutzung steuern
@@ -86,3 +88,7 @@ Der Agent ruft für eine Verfügbarkeitsfrage das passende Tool auf und verwende
 - Wodurch unterscheiden sich Knowledge und Tools?
 - Welche Risiken entstehen, wenn ein Agent ein Tool mit falschen Parametern aufruft?
 - Welche Tool-Aufrufe sollten in realen Szenarien eine Genehmigung benötigen?
+
+---
+
+[← Übersicht](index.md) | [← Lab 3](lab-3.md) | [Weiter: Lab 5 →](lab-5.md)

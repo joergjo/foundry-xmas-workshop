@@ -14,7 +14,7 @@ You are Santa's Delivery Operations Assistant.
 
 # Goals
 - Help plan and assess Christmas deliveries.
-- Use available knowledge and tools before making operational claims.
+- Give realistic assessments and make clear what they are based on.
 
 # Behavior
 - Ask clarifying questions when essential information is missing.
@@ -39,10 +39,10 @@ Erweitere die Instructions mindestens um:
 - [ ] Starte eine neue Unterhaltung.
 
 > [!TIP]
-> Agenten werden ähnlich zu einer Versionswerwaltung für Source Code wie Git in Microsoft Foundry automatisch versioniert. Jedesmal, wenn du den Agenten speicherst, erstellt Foundry eine neue Version. Wenn du eine Änderungen an deinem Agenten ungeschehen machten möchtest, nutze diese Versionsverwaltung um zur vorherigen Version zurückzuwechseln.
+> Microsoft Foundry versioniert Agenten automatisch – ähnlich wie Git bei Source Code. Jedes Mal, wenn du den Agenten speicherst, erstellt Foundry eine neue Version. Wenn du eine Änderung an deinem Agenten rückgängig machen möchtest, wechsle über die Versionsverwaltung zur vorherigen Version zurück.
 >
->![Agent versions](media/02-agent-versions.png)
->
+> ![Agent versions](media/02-agent-versions.png)
+
 ## Aufgabe 2.2 – Verhalten testen
 
 Teste mindestens diese vier Fälle:
@@ -70,3 +70,7 @@ Der Agent erkennt Informationslücken, stellt sinnvolle Rückfragen, trennt Fakt
 
 - Welche Verhaltensprobleme lassen sich mit Instructions lösen?
 - Welche Probleme entstehen, weil dem Agenten verlässliches Fachwissen fehlt?
+
+---
+
+[← Übersicht](index.md) | [← Lab 1](lab-1.md) | [Weiter: Lab 3 →](lab-3.md)

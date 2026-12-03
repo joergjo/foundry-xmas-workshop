@@ -11,7 +11,7 @@ Santa benötigt einen digitalen Assistenten für seine Lieferoperationen. Du ent
 - [ ] Vergib einen eindeutigen Namen, zum Beispiel `santa-delivery-agent`.
 - [ ] Wähle als Interaction Mode **Text**.
 - [ ] Aktiviere **Use the Microsoft Copilot harness**.
-- [ ] Wähle das vom Trainer angegebene Modell.
+- [ ] Wähle das vorbereitete Chat-Modell-Deployment, das der Trainer angibt.
 - [ ] Erstelle den Agenten.
 - [ ] Öffne den Playground.
 
@@ -55,3 +55,12 @@ Notiere vor dem nächsten Lab deine Entscheidungen:
 - [ ] Der Agent wurde mit Copilot Harness erstellt.
 - [ ] Der Agent antwortet im Playground.
 - [ ] Du hast Schwächen der Baseline identifiziert.
+
+## Reflexion
+
+- Welche Schwächen der Baseline lassen sich vermutlich mit Instructions beheben?
+- Für welche Schwächen fehlen dem Agenten Wissen oder aktuelle Daten?
+
+---
+
+[← Übersicht](index.md) | [← Lab 0](lab-0.md) | [Weiter: Lab 2 →](lab-2.md)
